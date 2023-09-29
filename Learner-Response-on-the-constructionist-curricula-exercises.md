@@ -1,5 +1,5 @@
 LO 1. Understand the basic principles and assumptions for modelling the spread of disease in a closed population	
-Response Codes	Learner Response
+Response Codes	Learner Response 
 R1: When I set the five parameters this model will setup a initial situation of a crowded place according to the slide of initial-people. Now when I go for the 'go' button it will show the infection rate and after few time interval it shows the all the people recover.
 R2: The number of infected people increase but they recover however there were also people who didn't even got infected if the initial infected number of people are lesser than a threshold. If large initial infected people, almost all got infected but in the end got cured.
 R3: The definition mentions mathematical modelling and discusses parameters and assumptions of the model, I just gave a basic overview of the system.
